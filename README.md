@@ -25,4 +25,5 @@ Este é um projeto simples de uma calculadora, desenvolvido em HTML5, CSS3 e Jav
 ## 🔗 Projeto no ar
 
 Você pode acessar a página publicada no GitHub Pages aqui:
+
 👉 [https://manuelavbsv.github.io/calculadora/](https://manuelavbsv.github.io/calculadora/)
